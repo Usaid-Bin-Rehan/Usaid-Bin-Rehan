@@ -133,7 +133,3 @@
 </p>
 
 ---
-
-<p align="center">
-  <i>⭐️ From <b>Usaid Bin Rehan</b></i>
-</p>
