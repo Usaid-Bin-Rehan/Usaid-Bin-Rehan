@@ -8,22 +8,21 @@
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/104893311/219148682-fd27b1a7-85a4-4ac7-8a49-6025a58fb62c.gif" />
 
-- 💼 **Executive Software Engineer** at **QBS Co.** (June 2024 – Present)
-- 🧠 **Backend & Distributed Systems Specialist** with strong focus on **.NET Core**, **Enterprise Microservices**, and **Cloud-Native Architecture**
-- 🧩 Lead contributor in **.NET Core**, **Kubernetes**, **gRPC**, and **event-driven systems**
+- 💼 **Software Engineer** at **AKSiQ** (Jan 2026 – Present)
+- 🧠 **Backend & Distributed Systems Specialist** with strong focus on **.NET Core**, **Enterprise Microservices**, and **Cloud-Native Architectures**
 - 🤖 Deeply interested in **Agentic AI**, **LLMs**, and **RAG-based enterprise solutions**
 - 🏗️ Advocate of **Clean Architecture**, **SOLID principles**, and **scalable system design**
 - 🧑‍🏫 Mentored **5+ interns and junior engineers** through production-grade onboarding and architecture reviews
-- 🔍 Regularly provide **L3 production support**, debugging real-time issues and improving observability
-- 🚀 Passionate about transforming complex legacy systems into **modern, resilient platforms**
-- 🎯 **Career Goal:** Become a **Staff/Principal Engineer** driving architecture, AI adoption, and platform scalability
 
 <br/>
 
 ## 💼 Professional Experience
 
-### 🏢 QBS Co. — *Executive Software Engineer*
-**June 2024 – Present**
+### 🏢 AKSiQ — *Software Engineer*
+**Jan 2026 - Present**
+
+### 🏢 QBS Co. — *Software Engineer*
+**June 2024 – Jan 2026**
 
 - Developed and maintained high-performance backend APIs using **ASP.NET Core**, **PostgreSQL**, and **EF Core**
 - Led architectural consistency across microservices, reducing technical debt and improving maintainability
@@ -124,12 +123,3 @@
 - Prototyped multitenancy and evaluated OIDC SSO & LinkedIn integrations
 
 <br/>
-
-## 🤝 Connect With Me
-
-<p align="left">
-<a href="https://www.linkedin.com/in/Usaid-Bin-Rehan" target="_blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</p>
-
----
